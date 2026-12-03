@@ -1,8 +1,13 @@
 export const SCHEMA_VERSION = 1 as const;
+
 export type DocumentMode = 'resume' | 'cv';
+
 export type TemplateId = 'minimal' | 'modern' | 'sidebar' | 'academic';
+
 export type PageFormat = 'a4' | 'letter';
+
 export type FontFamilyId = 'sans' | 'serif' | 'editorial' | 'mono';
+
 export type SectionKind =
   | 'summary'
   | 'experience'
@@ -17,12 +22,12 @@ export type SectionKind =
 
 export interface SocialLink {
   id: string;
-  lable: string;
+  label: string;
   url: string;
 }
 
 export interface PersonalInfo {
-  firstName: string;
+  fullName: string;
   headline: string;
   email: string;
   phone: string;
@@ -33,18 +38,18 @@ export interface PersonalInfo {
 }
 
 export interface EntryItem {
-    id: string;
-    title: string;
-    subtitle: string;
-    meta: string;
-    location: string;
-    startDate: string;
-    endDate: string;
-    current: boolean;
-    description: string;
-    highlights: string[];
-    tags: string[];
-    url: string;
+  id: string;
+  title: string;
+  subtitle: string;
+  meta: string;
+  location: string;
+  startDate: string;
+  endDate: string;
+  current: boolean;
+  description: string;
+  highlights: string[];
+  tags: string[];
+  url: string;
 }
 
 export interface Section {
